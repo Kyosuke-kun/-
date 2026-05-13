@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu Example</title>
+  <link rel="stylesheet" href="second.css">
+</head>
+  <body>
+    <div class="left-panel" role="navigation" aria-label="Main menu">
+      <button class="menu-btn" id="startBtn"><span class="label">НАЧАТЬ ИГРАТЬ</span></button>
+      <button class="menu-btn" id="settingsBtn"><span class="label">НАСТРОЙКИ</span></button>
+      <button class="menu-btn" id="creditsBtn"><span class="label">ТИТРЫ</span></button>
+      <button class="menu-btn" id="exitBtn"><span class="label">ВЫХОД</span></button>
+    </div>
+    <script>
+      document.getElementById('startBtn').addEventListener('click', ()=> {
+        alert('Начать играть — действие запускается.');
+      });
+      document.getElementById('settingsBtn').addEventListener('click', ()=> {
+        alert('Открыть настройки.');
+      });
+      document.getElementById('creditsBtn').addEventListener('click', ()=> {
+        alert('Показать титры.');
+      });
+      document.getElementById('exitBtn').addEventListener('click', ()=> {
+        if(confirm('Выйти из приложения?')) {
+          window.close();
+          setTimeout(()=> location.href = 'about:blank', 200);
+        }
+      });
+    </script>
+  </body>
+  </html>
