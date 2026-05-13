@@ -1,0 +1,63 @@
+html,body{
+    height:100%;
+    margin:0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  .left-panel{
+    position:fixed;
+    left:28px;
+    top:28px;
+    display:flex;
+    flex-direction:column;
+    gap:var(--gap);
+    align-items:flex-start;
+  }
+
+  .menu-btn{
+    width:var(--btn-width);
+    height:var(--btn-height);
+    background:linear-gradient(180deg,var(--btn) 0%, #7a1c1c 100%);
+    color:var(--btn-text);
+    border:none;
+    border-radius:var(--radius);
+    box-shadow:0 6px 0 0 var(--btn-dark), 0 8px 18px var(--shadow);
+    font-size:18px;
+    letter-spacing:0.6px;
+    padding:0 18px;
+    text-align:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    user-select:none;
+    transition:transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+  }
+
+  .menu-btn.small{
+    width:140px;
+    height:44px;
+    font-size:14px;
+  }
+
+  .menu-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 0 0 var(--btn-dark), 0 14px 28px rgba(0,0,0,0.2);
+  }
+  .menu-btn:active{
+    transform:translateY(2px);
+    box-shadow:0 3px 0 0 rgba(0,0,0,0.28);
+    background:linear-gradient(180deg,#7a1c1c 0%, var(--btn) 100%);
+  }
+
+  .menu-btn .label{
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .menu-btn.outline{
+    background:linear-gradient(180deg,var(--btn) 0%, #771b1b 100%);
+  }
