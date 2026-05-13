@@ -1,0 +1,51 @@
+body {
+    background-color: #B8B592;
+}
+
+.horizontal-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.textbox-container {
+    margin-left: 44px;
+    margin-bottom: 44px;
+}
+
+.textbox {
+    width: 28vw;
+    border-radius: 13px;
+    font-size: 48;
+    padding-left: 12.5px;
+    padding-right: 12.5px;
+    text-align: center;
+    padding-top: 45px;
+    background-color: #FFFBFB;
+    color: #0D000D;
+}
+
+.welcome {
+    margin-top: 44px;
+    height: 14vh;
+}
+
+.description {
+    height: 73vh;
+}
+
+.button {
+    margin-left: auto;
+    margin-right: 44px;
+    margin-top: auto;
+    height: 10vh;
+    text-align: center;
+}
+
+.site-start-button {
+    width: 25vw;
+    border-radius: 13px;
+    font-size: 48;
+    padding-top: 25px;
+    background-color: #FFFBFB;
+    color: #0D000D;
+}
